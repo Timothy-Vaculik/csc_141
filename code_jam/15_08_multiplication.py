@@ -2,7 +2,8 @@
 # Code for rolling two dice and multiplying the results
 # I think is is difficulty of 8/10
 
-from plotly.graph_objects import Figure, Bar, Layout
+from plotly.graph_objects 
+import Figure, Bar, Layout
 from plotly import offline
 
 from die import Die
